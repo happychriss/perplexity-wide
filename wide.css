@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* Applied when body carries data-perplexity-wide="true" */
+
+body[data-perplexity-wide="true"] [class*="max-w-threadContentWidth"] {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* Homepage container constrained by sm:max-w-screen-md */
+body[data-perplexity-wide="true"] [class*="max-w-screen-md"] {
+  max-width: 100% !important;
+}
+
+body[data-perplexity-wide="true"] .scrollable-container,
+body[data-perplexity-wide="true"] .scrollable-container > div {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* Inter font sitewide — override Perplexity's per-element font declarations */
+body[data-perplexity-wide="true"],
+body[data-perplexity-wide="true"] * {
+  font-family: "Inter", system-ui, sans-serif !important;
+}
+
+/* Hide the right-side sources panel */
+body[data-perplexity-wide="true"] [data-testid="related-panel"] {
+  display: none !important;
+}

@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "Perplexity Wide",
+  "version": "1.0",
+  "description": "Makes Perplexity.ai chat full-width with an on/off toggle.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "perplexity-wide@local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "*://www.perplexity.ai/*"
+  ],
+  "browser_action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "Perplexity Wide"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.perplexity.ai/*"],
+      "js": ["content.js"],
+      "css": ["wide.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
